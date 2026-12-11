@@ -2,8 +2,8 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'payalpd12345/bluegreen-demo'
-        APP_SERVER = 'ubuntu@YOUR_APP_PUBLIC_IP'
+        DOCKER_IMAGE = 'payalpd12345/bluegreendeployment'
+        APP_SERVER = 'ec2-user@13.126.59.4'
     }
 
     stages {
@@ -11,7 +11,7 @@ pipeline {
         stage('Clone Repository') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/YOUR_USERNAME/jenkins-blue-green.git'
+                    url: 'https://github.com/payalpd/jenkins-blue-green.git'
             }
         }
 
