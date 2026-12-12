@@ -1,0 +1,42 @@
+Project Overview :
+
+This project demonstrates an automated Blue-Green deployment strategy using Jenkins, Docker, Nginx and AWS EC2.
+The objective is to deploy new application versions without downtime by maintaining two separate environments: Blue and Green.
+Jenkins automates the build and deployment process, Docker manages application containers, and Nginx handles traffic switching between environments.
+
+Technologies Used :
+AWS EC2
+Jenkins
+Docker
+Docker Hub
+Nginx
+Git & GitHub
+Linux / Ubuntu
+Shell Scripting
+
+Architecture :
+Developer → GitHub → Jenkins → Docker Build → Docker Hub → AWS EC2 → Nginx → Application
+
+Project Features :
+Automated CI/CD pipeline using Jenkins.
+Docker image creation and push to Docker Hub.
+Blue and Green application environments.
+Nginx reverse proxy for traffic management.
+Automated traffic switching.
+Application health checks.
+Rollback capability.
+Zero-downtime deployment strategy.
+
+Project Structure :
+
+jenkins-blue-green/
+│
+├── Jenkinsfile
+├── Dockerfile
+├── index.html
+├── scripts/
+│   └── deploy.sh
+├── nginx/
+│   └── active-upstream.conf
+└── README.md
+
