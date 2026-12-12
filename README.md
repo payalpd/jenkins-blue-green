@@ -42,3 +42,6 @@ jenkins-blue-green/
 
 <img width="936" height="76" alt="Screenshot 2026-12-12 000825" src="https://github.com/user-attachments/assets/7aa2fbaa-449d-4899-8531-b2c7c8536ff2" />
 
+<img width="1888" height="652" alt="Screenshot 2026-12-12 000106" src="https://github.com/user-attachments/assets/211155e3-1767-40d6-9ef0-e4271f4ae25e" />
+
+
