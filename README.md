@@ -40,3 +40,5 @@ jenkins-blue-green/
 │   └── active-upstream.conf
 └── README.md
 
+<img width="936" height="76" alt="Screenshot 2026-12-12 000825" src="https://github.com/user-attachments/assets/7aa2fbaa-449d-4899-8531-b2c7c8536ff2" />
+
