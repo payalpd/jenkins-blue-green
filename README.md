@@ -5,13 +5,13 @@ The objective is to deploy new application versions without downtime by maintain
 Jenkins automates the build and deployment process, Docker manages application containers, and Nginx handles traffic switching between environments.
 
 Technologies Used :
-AWS EC2
-Jenkins
-Docker
-Docker Hub
-Nginx
-Git & GitHub
-Linux / Ubuntu
+AWS EC2,
+Jenkins,
+Docker,
+Docker Hub,
+Nginx,
+Git & GitHub,
+Linux / Ubuntu,
 Shell Scripting
 
 Architecture :
